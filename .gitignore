@@ -1,0 +1,21 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+venv/
+
+# Runtime data
+data/chroma_db/
+data/cache/
+output/
+
+# Inputs are local for evaluation; keep folder, ignore files by default
+input/*.pdf
+input/*.mp3
+input/*.wav
+
+# OS files
+.DS_Store
+Thumbs.db
